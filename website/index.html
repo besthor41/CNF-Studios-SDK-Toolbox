@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CNF Studios</title>
+  <link href="https://fonts.googleapis.com/css2?family=Carlito:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="stylecss.css">
+</head>
+<body>
+  <header>
+    <h1>CNF Studios</h1>
+    <button id="menu-button" type="button" aria-label="Menü" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 48 32" aria-hidden="true"><path d="M2 13h26v6H2zM28 2l18 14-18 14"/></svg>
+    </button>
+    <nav id="menu" inert>
+      <a href="#projeler">Projeler</a>
+      <a href="#toolbox">Toolbox</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="projects">
+    <div>
+    <h2 id="projeler">Projeler</h2>
+    <ul class="tree">
+      <li><button type="button" data-target="misthy" aria-pressed="true">MisthyEngine</button></li>
+      <li><button type="button" data-target="slice" aria-pressed="false">Slice3D</button></li>
+      <li><button type="button" data-target="fmide" aria-pressed="false">FmIDE Studio</button></li>
+      <li><button type="button" data-target="texby" aria-pressed="false">TexBy2D</button></li>
+      <li><button type="button" data-target="frisdit" aria-pressed="false">Frisdit Music</button></li>
+    </ul>
+    </div>
+
+    <section class="panel" aria-live="polite">
+      <div id="misthy">
+        <h3>MisthyEngine</h3>
+        <p>MisthyEngine açıklamasını buraya yaz.</p>
+      </div>
+      <div id="slice" hidden>
+        <h3>Slice3D</h3>
+        <p>Slice3D açıklamasını buraya yaz.</p>
+      </div>
+      <div id="fmide" hidden>
+        <h3>FmIDE Studio</h3>
+        <p>FmIDE Studio açıklamasını buraya yaz.</p>
+      </div>
+      <div id="texby" hidden>
+        <h3>TexBy2D</h3>
+        <p>TexBy2D açıklamasını buraya yaz.</p>
+      </div>
+      <div id="frisdit" hidden>
+        <h3>Frisdit Music</h3>
+        <p>Frisdit Music açıklamasını buraya yaz.</p>
+      </div>
+    </section>
+    </div>
+
+    <h2 id="toolbox" class="toolbox-title">CNF STUDIOS TOOLBOX</h2>
+    <div class="toolbox">
+      <p>Toolbox anlatımını buraya yaz.</p>
+    </div>
+  </main>
+
+  <footer></footer>
+  <script src="script.js"></script>
+</body>
+</html>
